@@ -23,7 +23,7 @@
 .info__card { border: 1px solid var(--line); border-radius: 16px; background: var(--paper); padding: clamp(18px, 3vw, 26px); }
 .info__card h2, .info__card h3 { font-family: var(--serif); font-size: 1.3rem; line-height: 1.2; }
 .info__card p { margin-top: 8px; color: var(--ijuk); }
-.info__card a { color: var(--red); }
+.info__card a:not(.btn) { color: var(--red); }
 
 .info__facts { margin: 12px 0 0; display: grid; gap: 8px; }
 .info__facts div { display: flex; gap: 8px; flex-wrap: wrap; }
