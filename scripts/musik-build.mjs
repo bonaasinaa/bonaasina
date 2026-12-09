@@ -10,7 +10,7 @@ const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const SRC = join(ROOT, 'content/musik/lagu');
 const WEB = join(ROOT, 'web');
 const SITE = 'https://bonaasina.my.id';
-const V = '20261209c';
+const V = '20261209d';
 const WA = '6282245276374';
 
 const KOLEKSI = {
@@ -32,6 +32,7 @@ for (const s of songs) {
   if (!KOLEKSI[s.koleksi]) throw new Error(`${s.slug}: koleksi ${s.koleksi} tidak dikenal`);
   if (/—/.test(JSON.stringify(s))) throw new Error(`${s.slug}: ada em dash`);
   // Lagu berhak cipta hanya boleh memuat kutipan pembuka satu baris per bagian, bukan lirik.
+  if (s.lirik?.length && !(s.bebasHak === true || (s.izin?.dari && s.izin?.tanggal))) throw new Error(`${s.slug}: lirik lengkap hanya untuk lagu bebas hak atau yang punya izin tertulis (isi "izin": {"dari", "tanggal"})`);
   for (const b of s.bagian || []) {
     if (b.asli && !s.bebasHak && (/\n/.test(b.asli) || b.asli.split(/\s+/).length > 8)) throw new Error(`${s.slug}: kutipan "${b.label}" terlalu panjang untuk lagu berhak cipta`);
   }
@@ -141,6 +142,30 @@ function songPage(s) {
           <p class="bm-sum__text">${esc(s.ringkas)}</p>
         </section>
 
+${s.lirik?.length ? `
+        <section class="bm-part bm-sing" id="nyanyi" aria-labelledby="singTitle">
+          <div class="bm-arti__head">
+            <h2 id="singTitle">Nyanyikan bersama</h2>
+            <div class="bm-sing__tools">
+              <fieldset class="bm-mode">
+                <legend class="sr-only">Tampilan lirik</legend>
+                <input type="radio" name="bmSing" id="bmSingDua" value="dua" checked><label for="bmSingDua">Lirik + arti</label>
+                <input type="radio" name="bmSing" id="bmSingAsli" value="asli"><label for="bmSingAsli">Lirik saja</label>
+              </fieldset>
+              <button type="button" class="bm-big" id="bmBig" aria-pressed="false">Huruf besar</button>
+            </div>
+          </div>
+          <p class="bm-note">Ketuk satu baris untuk menandai posisi Anda, lalu pakai panah atas dan bawah untuk pindah. ${s.izin ? `Lirik dimuat dengan izin dari ${esc(s.izin.dari)}.` : 'Lagu ini bebas hak cipta.'} Terjemahan oleh Bona Music.</p>
+          <div class="bm-lyrics">
+            ${s.lirik.map((bait) => `<div class="bm-stanza">
+              <p class="bm-stanza__label">${esc(bait.label)}</p>
+              <ol>
+                ${bait.baris.map((l) => `<li><button type="button" class="bm-ly"><span class="bm-ly__asli"${LANG[s.bahasa] ? ` lang="${LANG[s.bahasa]}"` : ''}>${esc(l.asli)}</span><span class="bm-ly__arti"><span lang="id">${esc(l.arti)}</span></span></button></li>`).join('\n                ')}
+              </ol>
+            </div>`).join('\n            ')}
+          </div>
+        </section>
+` : ''}
         <section class="bm-part" aria-labelledby="maknaTitle">
           <h2 id="maknaTitle">Makna &amp; filosofi</h2>
           ${paras(s.makna)}
