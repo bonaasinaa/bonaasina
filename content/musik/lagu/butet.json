@@ -15,24 +15,29 @@
  ],
  "bagian": [
   {
-   "label": "Bait awal",
-   "teks": "Ayah berada di pengungsian dan berperang secara gerilya dalam keadaan darurat. Si butet diminta bersabar."
+   "label": "Bait 1",
+   "asli": "Butet, di pangungsian do apang mu",
+   "teks": "Ayah berada di pengungsian dan ikut berperang gerilya dalam keadaan darurat."
   },
   {
-   "label": "Bait tengah",
-   "teks": "Si anak diminta tidak patah semangat selama menunggu kabar."
+   "label": "Bait 2",
+   "asli": "Butet, so tung ngolngolan roha muna",
+   "teks": "Si butet diminta tidak jemu hatinya selama menunggu kabar atau surat dari ayah."
   },
   {
-   "label": "Bait berikutnya",
-   "teks": "Ayah akan segera pulang, dan musuh harus dikalahkan."
+   "label": "Bait 3",
+   "asli": "Musunta i ikkon saut do talu",
+   "teks": "Ayah akan segera pulang, karena musuh harus dikalahkan."
   },
   {
-   "label": "Bait akhir",
-   "teks": "Si anak didorong cepat besar dan menjadi anggota Palang Merah untuk membantu bangsa."
+   "label": "Bait 4",
+   "asli": "Asa adong da palang merah",
+   "teks": "Si anak didorong cepat besar supaya kelak menjadi Palang Merah, membantu negaranya."
   },
   {
    "label": "Refrein",
-   "teks": "Bunyi-bunyian vokal tanpa arti harfiah, khas nyanyian penidur."
+   "asli": "I doge doge doge",
+   "teks": "Bunyi-bunyian penidur tanpa arti harfiah, seperti \"wahai, wahai\" yang dinyanyikan pelan."
   }
  ],
  "kisah": [

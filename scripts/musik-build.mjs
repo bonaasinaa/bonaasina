@@ -10,7 +10,7 @@ const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const SRC = join(ROOT, 'content/musik/lagu');
 const WEB = join(ROOT, 'web');
 const SITE = 'https://bonaasina.my.id';
-const V = '20261209b';
+const V = '20261209c';
 const WA = '6282245276374';
 
 const KOLEKSI = {
@@ -31,6 +31,10 @@ for (const s of songs) {
   }
   if (!KOLEKSI[s.koleksi]) throw new Error(`${s.slug}: koleksi ${s.koleksi} tidak dikenal`);
   if (/—/.test(JSON.stringify(s))) throw new Error(`${s.slug}: ada em dash`);
+  // Lagu berhak cipta hanya boleh memuat kutipan pembuka satu baris per bagian, bukan lirik.
+  for (const b of s.bagian || []) {
+    if (b.asli && !s.bebasHak && (/\n/.test(b.asli) || b.asli.split(/\s+/).length > 8)) throw new Error(`${s.slug}: kutipan "${b.label}" terlalu panjang untuk lagu berhak cipta`);
+  }
 }
 
 const head = ({ title, desc, path, jsonld }) => `<!doctype html>
@@ -142,11 +146,18 @@ function songPage(s) {
           ${paras(s.makna)}
         </section>
 ${s.bagian?.length ? `
-        <section class="bm-part" aria-labelledby="bagianTitle">
-          <h2 id="bagianTitle">Arti per bagian</h2>
-          <p class="bm-note">Dijelaskan dengan kata-kata kami, bukan terjemahan baris per baris.</p>
+        <section class="bm-part bm-arti" aria-labelledby="bagianTitle">
+          <div class="bm-arti__head">
+            <h2 id="bagianTitle">Arti per bagian</h2>
+            ${s.bagian.some((b) => b.asli) ? `<fieldset class="bm-mode">
+              <legend class="sr-only">Tampilan arti per bagian</legend>
+              <input type="radio" name="bmMode" id="bmModeDua" value="dua" checked><label for="bmModeDua">Dengan kutipan</label>
+              <input type="radio" name="bmMode" id="bmModeId" value="id"><label for="bmModeId">Penjelasan saja</label>
+            </fieldset>` : ''}
+          </div>
+          <p class="bm-note">${s.bebasHak ? 'Lirik asli dan terjemahan kami.' : 'Kutipan pembuka tiap bagian, lalu artinya dengan kata-kata kami. Lirik lengkap tidak kami muat karena lagu ini masih dilindungi hak cipta.'}</p>
           <ol class="bm-verses">
-            ${s.bagian.map((b) => `<li><strong>${esc(b.label)}</strong><span>${esc(b.teks)}</span></li>`).join('\n            ')}
+            ${s.bagian.map((b) => `<li class="bm-verse"><strong class="bm-verse__label">${esc(b.label)}</strong><div class="bm-verse__grid">${b.asli ? `<p class="bm-verse__asli"${LANG[s.bahasa] ? ` lang="${LANG[s.bahasa]}"` : ''}><span>${esc(b.asli)}</span></p>` : ''}<p class="bm-verse__arti">${esc(b.teks)}</p></div></li>`).join('\n            ')}
           </ol>
         </section>
 ` : ''}${s.kisah?.length ? `
@@ -231,6 +242,7 @@ ${groups.map((g) => `
 ` + foot;
 }
 
+const LANG = { 'Batak Toba': 'bbc', Inggris: 'en', Indonesia: 'id' };
 const write = (rel, html) => { const p = join(WEB, rel); mkdirSync(join(p, '..'), { recursive: true }); writeFileSync(p, html); };
 for (const s of songs) write(`musik/lagu/${s.slug}/index.html`, songPage(s));
 write('musik/lagu/index.html', listPage());

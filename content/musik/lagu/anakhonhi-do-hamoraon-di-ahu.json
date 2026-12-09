@@ -13,7 +13,33 @@
   "Lagu ini mengikuti perjalanan orang tua sejak anak lahir sampai bersekolah dan menata masa depan. Di sepanjang jalan itu orang tua berutang, meminjam uang, kadang dipandang rendah, dan menahan susah, asal anak tidak kekurangan.",
   "Pesannya tegas: kekayaan benda tidak ada artinya dibanding memiliki anak. Nilai ini sangat dekat dengan cara banyak keluarga Batak memandang pendidikan anak sebagai tujuan hidup."
  ],
- "bagian": [],
+ "bagian": [
+  {
+   "label": "Bait 1",
+   "asli": "Ai tung so boi pe au inang",
+   "teks": "Walau tak bisa bersenang-senang seperti kawan yang penghasilannya lebih besar, anak-anaknya tidak boleh tertinggal."
+  },
+  {
+   "label": "Bait 2",
+   "asli": "marwol da marnilon marjom tangan",
+   "teks": "Tak mampu bergelang dan berjam tangan, apalagi bermobil sedan dan berberlian seperti kawan-kawan. Yang penting anak-anak tidak kekurangan."
+  },
+  {
+   "label": "Refrein",
+   "asli": "Nang so tarihutton au pe akka dongan",
+   "teks": "Tak apa tertinggal dari kawan-kawan, ia tidak sedih karenanya. Siang malam ia bekerja supaya anak-anak bisa sekolah setinggi-tingginya, sejauh tenaganya masih ada."
+  },
+  {
+   "label": "Bait 3",
+   "asli": "Marhoi-hoi pe au inang",
+   "teks": "Ia bekerja keras ke gunung dan ke lembah mencari nafkah sampai malam, asal anak-anak tidak tertinggal."
+  },
+  {
+   "label": "Baris kunci",
+   "asli": "Anakhonhi do hamoraon di ahu",
+   "teks": "\"Anakku adalah kekayaanku.\" Kalimat yang menutup setiap bait dan menjadi judul lagu."
+  }
+ ],
  "kisah": [
   "Lagu ini banyak dinyanyikan di keluarga Batak Toba, terutama oleh mereka yang sudah berumah tangga. Penelitian di Universitas Negeri Medan membaca empat nilai sosial di dalamnya: anak sebagai harta paling berharga, harta benda yang tak sebanding dengan anak, anak sebagai segalanya bagi orang tua, dan tanggung jawab besar orang tua atas hidup anak."
  ],

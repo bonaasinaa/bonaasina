@@ -43,7 +43,7 @@
   <link rel="preload" href="/fonts/libre-caslon-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/fonts.css?v=20261024a">
   <link rel="stylesheet" href="/css/site.css?v=20261209a">
-  <link rel="stylesheet" href="/musik/musik.css?v=20261209b">
+  <link rel="stylesheet" href="/musik/musik.css?v=20261209c">
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="stylesheet" href="/css/pwa.css?v=20261029k">
   <script src="/js/pwa.js?v=20261030a" defer></script>
@@ -85,6 +85,25 @@
           <h2 id="maknaTitle">Makna &amp; filosofi</h2>
           <p>Lagu ini mengikuti perjalanan orang tua sejak anak lahir sampai bersekolah dan menata masa depan. Di sepanjang jalan itu orang tua berutang, meminjam uang, kadang dipandang rendah, dan menahan susah, asal anak tidak kekurangan.</p>
           <p>Pesannya tegas: kekayaan benda tidak ada artinya dibanding memiliki anak. Nilai ini sangat dekat dengan cara banyak keluarga Batak memandang pendidikan anak sebagai tujuan hidup.</p>
+        </section>
+
+        <section class="bm-part bm-arti" aria-labelledby="bagianTitle">
+          <div class="bm-arti__head">
+            <h2 id="bagianTitle">Arti per bagian</h2>
+            <fieldset class="bm-mode">
+              <legend class="sr-only">Tampilan arti per bagian</legend>
+              <input type="radio" name="bmMode" id="bmModeDua" value="dua" checked><label for="bmModeDua">Dengan kutipan</label>
+              <input type="radio" name="bmMode" id="bmModeId" value="id"><label for="bmModeId">Penjelasan saja</label>
+            </fieldset>
+          </div>
+          <p class="bm-note">Kutipan pembuka tiap bagian, lalu artinya dengan kata-kata kami. Lirik lengkap tidak kami muat karena lagu ini masih dilindungi hak cipta.</p>
+          <ol class="bm-verses">
+            <li class="bm-verse"><strong class="bm-verse__label">Bait 1</strong><div class="bm-verse__grid"><p class="bm-verse__asli" lang="bbc"><span>Ai tung so boi pe au inang</span></p><p class="bm-verse__arti">Walau tak bisa bersenang-senang seperti kawan yang penghasilannya lebih besar, anak-anaknya tidak boleh tertinggal.</p></div></li>
+            <li class="bm-verse"><strong class="bm-verse__label">Bait 2</strong><div class="bm-verse__grid"><p class="bm-verse__asli" lang="bbc"><span>marwol da marnilon marjom tangan</span></p><p class="bm-verse__arti">Tak mampu bergelang dan berjam tangan, apalagi bermobil sedan dan berberlian seperti kawan-kawan. Yang penting anak-anak tidak kekurangan.</p></div></li>
+            <li class="bm-verse"><strong class="bm-verse__label">Refrein</strong><div class="bm-verse__grid"><p class="bm-verse__asli" lang="bbc"><span>Nang so tarihutton au pe akka dongan</span></p><p class="bm-verse__arti">Tak apa tertinggal dari kawan-kawan, ia tidak sedih karenanya. Siang malam ia bekerja supaya anak-anak bisa sekolah setinggi-tingginya, sejauh tenaganya masih ada.</p></div></li>
+            <li class="bm-verse"><strong class="bm-verse__label">Bait 3</strong><div class="bm-verse__grid"><p class="bm-verse__asli" lang="bbc"><span>Marhoi-hoi pe au inang</span></p><p class="bm-verse__arti">Ia bekerja keras ke gunung dan ke lembah mencari nafkah sampai malam, asal anak-anak tidak tertinggal.</p></div></li>
+            <li class="bm-verse"><strong class="bm-verse__label">Baris kunci</strong><div class="bm-verse__grid"><p class="bm-verse__asli" lang="bbc"><span>Anakhonhi do hamoraon di ahu</span></p><p class="bm-verse__arti">&quot;Anakku adalah kekayaanku.&quot; Kalimat yang menutup setiap bait dan menjadi judul lagu.</p></div></li>
+          </ol>
         </section>
 
         <section class="bm-part" aria-labelledby="kisahTitle">
@@ -177,6 +196,6 @@
   <script src="/vendor/ScrollTrigger.min.js" defer></script>
   <script src="/vendor/lenis.min.js" defer></script>
   <script src="/js/nav.js?v=20261024a" defer></script>
-  <script src="/musik/musik.js?v=20261209b" defer></script>
+  <script src="/musik/musik.js?v=20261209c" defer></script>
 </body>
 </html>

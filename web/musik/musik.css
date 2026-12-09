@@ -169,9 +169,32 @@
 .bm-part p { font-size: 1.05rem; line-height: 1.75; }
 .bm-note { font-size: 14px !important; color: var(--ijuk); }
 .bm-verses { list-style: none; margin: 0; padding: 0; counter-reset: v; display: grid; gap: 8px; }
-.bm-verses li { counter-increment: v; display: grid; grid-template-columns: 48px minmax(0, 1fr); column-gap: 16px; padding: 16px 20px; background: var(--paper); border-radius: 16px; }
-.bm-verses li::before { content: counter(v, decimal-leading-zero); grid-row: span 2; font-family: var(--serif); font-size: 24px; line-height: 1.1; color: var(--red); }
-.bm-verses span { color: var(--ijuk); }
+.bm-verse { counter-increment: v; display: grid; grid-template-columns: 48px minmax(0, 1fr); column-gap: 16px; row-gap: 8px; padding: 20px 24px; background: var(--paper); border-radius: 16px; }
+.bm-verse::before { content: counter(v, decimal-leading-zero); grid-row: span 2; font-family: var(--serif); font-size: 24px; line-height: 1.1; color: var(--red); }
+.bm-verse__label { font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--ijuk); }
+.bm-verse__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); column-gap: 24px; align-items: start; transition: grid-template-columns .55s cubic-bezier(.22, .8, .2, 1), column-gap .55s cubic-bezier(.22, .8, .2, 1); }
+.bm-verse__grid:not(:has(.bm-verse__asli)) { grid-template-columns: minmax(0, 1fr); }
+.bm-verse__asli { min-width: 0; min-height: 0; overflow: hidden; margin: 0; font-family: var(--serif); font-style: italic; font-size: 20px !important; line-height: 1.35 !important; color: var(--ink); transition: opacity .35s ease, visibility .35s; }
+.bm-verse__asli span { display: block; padding-left: 16px; border-left: 2px solid var(--red); }
+.bm-verse__arti { margin: 0; color: var(--ink); }
+.bm-arti__head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 16px; }
+.bm-mode { display: inline-flex; margin: 0; padding: 4px; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); }
+.bm-mode input { position: absolute; opacity: 0; pointer-events: none; }
+.bm-mode label { min-height: 40px; display: inline-flex; align-items: center; padding: 8px 16px; border-radius: 999px; font-size: 14px; font-weight: 600; color: var(--ijuk); cursor: pointer; transition: background-color .3s ease, color .3s ease; }
+.bm-mode label:hover { color: var(--ink); }
+.bm-mode input:checked + label { background: var(--ink); color: var(--cream); }
+.bm-mode input:focus-visible + label { outline: 2px solid var(--red); outline-offset: 2px; }
+.bm-arti:has(#bmModeId:checked) .bm-verse__grid { grid-template-columns: minmax(0, 0fr) minmax(0, 1fr); column-gap: 0; }
+.bm-arti:has(#bmModeId:checked) .bm-verse__asli { opacity: 0; visibility: hidden; white-space: nowrap; }
+@media (max-width: 720px) {
+  .bm-verse { grid-template-columns: 32px minmax(0, 1fr); column-gap: 12px; padding: 16px; }
+  .bm-verse::before { font-size: 20px; }
+  .bm-verse__grid, .bm-verse__grid:not(:has(.bm-verse__asli)) { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) auto; row-gap: 8px; transition: grid-template-rows .55s cubic-bezier(.22, .8, .2, 1), row-gap .55s cubic-bezier(.22, .8, .2, 1); }
+  .bm-verse__grid:not(:has(.bm-verse__asli)) { grid-template-rows: auto; }
+  .bm-arti:has(#bmModeId:checked) .bm-verse__grid { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 0fr) auto; row-gap: 0; }
+  .bm-arti:has(#bmModeId:checked) .bm-verse__asli { white-space: normal; }
+  .bm-mode label { padding: 8px 12px; }
+}
 .bm-facts { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
 .bm-facts li { position: relative; padding-left: 28px; font-size: 1.05rem; }
 .bm-facts li::before { content: ""; position: absolute; left: 4px; top: .6em; width: 9px; height: 9px; transform: rotate(45deg); background: var(--red); }
@@ -216,5 +239,5 @@
 @media (max-width: 560px) { .bm-foot__in { grid-template-columns: minmax(0, 1fr); } }
 
 @media (prefers-reduced-motion: reduce) {
-  .bm-fan__card, .bm-card { transition: none; }
+  .bm-fan__card, .bm-card, .bm-verse__grid, .bm-verse__asli, .bm-mode label { transition: none; }
 }

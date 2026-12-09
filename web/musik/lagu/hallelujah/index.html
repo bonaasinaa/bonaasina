@@ -43,7 +43,7 @@
   <link rel="preload" href="/fonts/libre-caslon-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/fonts.css?v=20261024a">
   <link rel="stylesheet" href="/css/site.css?v=20261209a">
-  <link rel="stylesheet" href="/musik/musik.css?v=20261209b">
+  <link rel="stylesheet" href="/musik/musik.css?v=20261209c">
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="stylesheet" href="/css/pwa.css?v=20261029k">
   <script src="/js/pwa.js?v=20261030a" defer></script>
@@ -85,6 +85,24 @@
           <h2 id="maknaTitle">Makna &amp; filosofi</h2>
           <p>Bait-bait awalnya mengambil kisah Raja Daud dan Batsyeba dari Kitab 2 Samuel, serta Simson dan Delila dari Kitab Hakim-Hakim: orang-orang yang dekat dengan Tuhan tetapi jatuh karena hasrat dan cinta.</p>
           <p>Cohen menyebut lagu ini &quot;cukup gembira&quot; dan lahir dari keinginan untuk menegaskan imannya pada kehidupan. Menurutnya, di tengah dunia yang kacau, pada akhirnya hanya ada satu hal untuk dikatakan, yaitu haleluya.</p>
+        </section>
+
+        <section class="bm-part bm-arti" aria-labelledby="bagianTitle">
+          <div class="bm-arti__head">
+            <h2 id="bagianTitle">Arti per bagian</h2>
+            <fieldset class="bm-mode">
+              <legend class="sr-only">Tampilan arti per bagian</legend>
+              <input type="radio" name="bmMode" id="bmModeDua" value="dua" checked><label for="bmModeDua">Dengan kutipan</label>
+              <input type="radio" name="bmMode" id="bmModeId" value="id"><label for="bmModeId">Penjelasan saja</label>
+            </fieldset>
+          </div>
+          <p class="bm-note">Kutipan pembuka tiap bagian, lalu artinya dengan kata-kata kami. Lirik lengkap tidak kami muat karena lagu ini masih dilindungi hak cipta.</p>
+          <ol class="bm-verses">
+            <li class="bm-verse"><strong class="bm-verse__label">Bait 1</strong><div class="bm-verse__grid"><p class="bm-verse__asli" lang="en"><span>Now I've heard there was a secret chord</span></p><p class="bm-verse__arti">Daud konon memainkan akor rahasia yang menyenangkan Tuhan. Si penyanyi menyebut urutan nadanya sambil bertanya, apakah pendengar sungguh peduli pada musik.</p></div></li>
+            <li class="bm-verse"><strong class="bm-verse__label">Bait 2</strong><div class="bm-verse__grid"><p class="bm-verse__asli" lang="en"><span>Your faith was strong but you needed proof</span></p><p class="bm-verse__arti">Kisah Daud yang melihat Batsyeba mandi di atap, berpadu dengan Simson yang rambutnya dipotong. Hasrat menjatuhkan orang yang imannya kuat.</p></div></li>
+            <li class="bm-verse"><strong class="bm-verse__label">Bait akhir</strong><div class="bm-verse__grid"><p class="bm-verse__asli" lang="en"><span>Maybe there's a God above</span></p><p class="bm-verse__arti">Yang ia pelajari dari cinta justru kekalahan. Haleluya di sini bukan sorak kemenangan, melainkan pujian yang dingin dan patah.</p></div></li>
+            <li class="bm-verse"><strong class="bm-verse__label">Refrein</strong><div class="bm-verse__grid"><p class="bm-verse__asli" lang="en"><span>Hallelujah</span></p><p class="bm-verse__arti">Kata dari bahasa Ibrani yang berarti &quot;pujilah Tuhan&quot;, diulang dengan nada yang bisa terdengar sedih sekaligus bersyukur.</p></div></li>
+          </ol>
         </section>
 
         <section class="bm-part" aria-labelledby="kisahTitle">
@@ -176,6 +194,6 @@
   <script src="/vendor/ScrollTrigger.min.js" defer></script>
   <script src="/vendor/lenis.min.js" defer></script>
   <script src="/js/nav.js?v=20261024a" defer></script>
-  <script src="/musik/musik.js?v=20261209b" defer></script>
+  <script src="/musik/musik.js?v=20261209c" defer></script>
 </body>
 </html>

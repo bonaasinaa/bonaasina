@@ -43,7 +43,7 @@
   <link rel="preload" href="/fonts/libre-caslon-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/fonts.css?v=20261024a">
   <link rel="stylesheet" href="/css/site.css?v=20261209a">
-  <link rel="stylesheet" href="/musik/musik.css?v=20261209b">
+  <link rel="stylesheet" href="/musik/musik.css?v=20261209c">
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="stylesheet" href="/css/pwa.css?v=20261029k">
   <script src="/js/pwa.js?v=20261030a" defer></script>
@@ -85,6 +85,23 @@
           <h2 id="maknaTitle">Makna &amp; filosofi</h2>
           <p>Lissoi adalah lagu kebersamaan. Isinya mengajak teman berkumpul, bernyanyi, menari, dan minum tuak supaya rasa sedih dan susah hilang untuk sementara.</p>
           <p>Lagu ini lekat dengan suasana lapo tuak, kedai tempat orang Batak berkumpul, bercakap, dan bernyanyi bersama. Di sana, bernyanyi bersama adalah cara melepas lelah dan menjaga persaudaraan.</p>
+        </section>
+
+        <section class="bm-part bm-arti" aria-labelledby="bagianTitle">
+          <div class="bm-arti__head">
+            <h2 id="bagianTitle">Arti per bagian</h2>
+            <fieldset class="bm-mode">
+              <legend class="sr-only">Tampilan arti per bagian</legend>
+              <input type="radio" name="bmMode" id="bmModeDua" value="dua" checked><label for="bmModeDua">Dengan kutipan</label>
+              <input type="radio" name="bmMode" id="bmModeId" value="id"><label for="bmModeId">Penjelasan saja</label>
+            </fieldset>
+          </div>
+          <p class="bm-note">Kutipan pembuka tiap bagian, lalu artinya dengan kata-kata kami. Lirik lengkap tidak kami muat karena lagu ini masih dilindungi hak cipta.</p>
+          <ol class="bm-verses">
+            <li class="bm-verse"><strong class="bm-verse__label">Bait 1</strong><div class="bm-verse__grid"><p class="bm-verse__asli" lang="bbc"><span>Dongan sapang kilalaan</span></p><p class="bm-verse__arti">Sapaan untuk kawan senasib sepenanggungan: susah yang dialami bersama, mari dilupakan bersama, lalu bernyanyi bersama.</p></div></li>
+            <li class="bm-verse"><strong class="bm-verse__label">Refrein</strong><div class="bm-verse__grid"><p class="bm-verse__asli" lang="bbc"><span>Lissoi lissoi, o parmitu</span></p><p class="bm-verse__arti">Seruan bersulang untuk kawan-kawan minum tuak. Lissoi sendiri adalah seruan riang, bukan kata dengan arti harfiah yang kami temukan.</p></div></li>
+            <li class="bm-verse"><strong class="bm-verse__label">Bait 2</strong><div class="bm-verse__grid"><p class="bm-verse__asli" lang="bbc"><span>Sirupma sirupma, dorgukma dorgukma</span></p><p class="bm-verse__arti">Ajakan meneguk dan mengangkat gelas bersama-sama, menegaskan suasana pesta di lapo.</p></div></li>
+          </ol>
         </section>
 
         <section class="bm-part" aria-labelledby="kisahTitle">
@@ -177,6 +194,6 @@
   <script src="/vendor/ScrollTrigger.min.js" defer></script>
   <script src="/vendor/lenis.min.js" defer></script>
   <script src="/js/nav.js?v=20261024a" defer></script>
-  <script src="/musik/musik.js?v=20261209b" defer></script>
+  <script src="/musik/musik.js?v=20261209c" defer></script>
 </body>
 </html>

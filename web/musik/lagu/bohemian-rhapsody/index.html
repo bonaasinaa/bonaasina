@@ -43,7 +43,7 @@
   <link rel="preload" href="/fonts/libre-caslon-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/fonts.css?v=20261024a">
   <link rel="stylesheet" href="/css/site.css?v=20261209a">
-  <link rel="stylesheet" href="/musik/musik.css?v=20261209b">
+  <link rel="stylesheet" href="/musik/musik.css?v=20261209c">
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="stylesheet" href="/css/pwa.css?v=20261029k">
   <script src="/js/pwa.js?v=20261030a" defer></script>
@@ -87,15 +87,22 @@
           <p>Tafsir yang paling umum: pengakuan seorang pembunuh muda kepada ibunya, lalu detik-detik menjelang hukuman, ada yang mengaitkannya dengan novel Orang Asing karya Albert Camus. Tafsir lain membacanya sebagai cermin kehidupan pribadi Mercury, termasuk hubungannya dengan Mary Austin. Ada pula yang menganggap liriknya ditulis terutama agar pas dengan musiknya.</p>
         </section>
 
-        <section class="bm-part" aria-labelledby="bagianTitle">
-          <h2 id="bagianTitle">Arti per bagian</h2>
-          <p class="bm-note">Dijelaskan dengan kata-kata kami, bukan terjemahan baris per baris.</p>
+        <section class="bm-part bm-arti" aria-labelledby="bagianTitle">
+          <div class="bm-arti__head">
+            <h2 id="bagianTitle">Arti per bagian</h2>
+            <fieldset class="bm-mode">
+              <legend class="sr-only">Tampilan arti per bagian</legend>
+              <input type="radio" name="bmMode" id="bmModeDua" value="dua" checked><label for="bmModeDua">Dengan kutipan</label>
+              <input type="radio" name="bmMode" id="bmModeId" value="id"><label for="bmModeId">Penjelasan saja</label>
+            </fieldset>
+          </div>
+          <p class="bm-note">Kutipan pembuka tiap bagian, lalu artinya dengan kata-kata kami. Lirik lengkap tidak kami muat karena lagu ini masih dilindungi hak cipta.</p>
           <ol class="bm-verses">
-            <li><strong>Pembuka</strong><span>Bagian a cappella yang mempertanyakan apakah semua ini nyata atau khayalan.</span></li>
-            <li><strong>Balada</strong><span>Pengakuan kepada ibu: sebuah nyawa telah diambil, dan hidup terasa sudah hancur.</span></li>
-            <li><strong>Bagian opera</strong><span>Paduan suara yang saling bersahutan, seolah memperebutkan nasib si pemuda.</span></li>
-            <li><strong>Bagian rock keras</strong><span>Si pemuda melawan balik dan menolak diperlakukan semena-mena.</span></li>
-            <li><strong>Penutup</strong><span>Kembali tenang: pasrah, seolah tidak ada lagi yang benar-benar penting.</span></li>
+            <li class="bm-verse"><strong class="bm-verse__label">Pembuka</strong><div class="bm-verse__grid"><p class="bm-verse__asli" lang="en"><span>Is this the real life?</span></p><p class="bm-verse__arti">Bagian a cappella yang mempertanyakan apakah semua ini nyata atau khayalan.</p></div></li>
+            <li class="bm-verse"><strong class="bm-verse__label">Balada</strong><div class="bm-verse__grid"><p class="bm-verse__asli" lang="en"><span>Mama, just killed a man</span></p><p class="bm-verse__arti">Pengakuan kepada ibu: sebuah nyawa telah diambil, dan hidup terasa sudah hancur.</p></div></li>
+            <li class="bm-verse"><strong class="bm-verse__label">Bagian opera</strong><div class="bm-verse__grid"><p class="bm-verse__asli" lang="en"><span>I see a little silhouetto of a man</span></p><p class="bm-verse__arti">Paduan suara yang saling bersahutan, seolah memperebutkan nasib si pemuda.</p></div></li>
+            <li class="bm-verse"><strong class="bm-verse__label">Bagian rock keras</strong><div class="bm-verse__grid"><p class="bm-verse__asli" lang="en"><span>So you think you can stone me</span></p><p class="bm-verse__arti">Si pemuda melawan balik dan menolak diperlakukan semena-mena.</p></div></li>
+            <li class="bm-verse"><strong class="bm-verse__label">Penutup</strong><div class="bm-verse__grid"><p class="bm-verse__asli" lang="en"><span>Nothing really matters</span></p><p class="bm-verse__arti">Kembali tenang: pasrah, seolah tidak ada lagi yang benar-benar penting.</p></div></li>
           </ol>
         </section>
 
@@ -189,6 +196,6 @@
   <script src="/vendor/ScrollTrigger.min.js" defer></script>
   <script src="/vendor/lenis.min.js" defer></script>
   <script src="/js/nav.js?v=20261024a" defer></script>
-  <script src="/musik/musik.js?v=20261209b" defer></script>
+  <script src="/musik/musik.js?v=20261209c" defer></script>
 </body>
 </html>

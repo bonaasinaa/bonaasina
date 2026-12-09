@@ -13,7 +13,23 @@
   "Lissoi adalah lagu kebersamaan. Isinya mengajak teman berkumpul, bernyanyi, menari, dan minum tuak supaya rasa sedih dan susah hilang untuk sementara.",
   "Lagu ini lekat dengan suasana lapo tuak, kedai tempat orang Batak berkumpul, bercakap, dan bernyanyi bersama. Di sana, bernyanyi bersama adalah cara melepas lelah dan menjaga persaudaraan."
  ],
- "bagian": [],
+ "bagian": [
+  {
+   "label": "Bait 1",
+   "asli": "Dongan sapang kilalaan",
+   "teks": "Sapaan untuk kawan senasib sepenanggungan: susah yang dialami bersama, mari dilupakan bersama, lalu bernyanyi bersama."
+  },
+  {
+   "label": "Refrein",
+   "asli": "Lissoi lissoi, o parmitu",
+   "teks": "Seruan bersulang untuk kawan-kawan minum tuak. Lissoi sendiri adalah seruan riang, bukan kata dengan arti harfiah yang kami temukan."
+  },
+  {
+   "label": "Bait 2",
+   "asli": "Sirupma sirupma, dorgukma dorgukma",
+   "teks": "Ajakan meneguk dan mengangkat gelas bersama-sama, menegaskan suasana pesta di lapo."
+  }
+ ],
  "kisah": [
   "Lissoi termasuk karya Nahum Situmorang yang paling sering dibawakan di acara santai dan pertemuan. Sumber yang kami periksa tidak mencatat tahun penciptaannya."
  ],
