@@ -1,0 +1,58 @@
+{
+ "slug": "bohemian-rhapsody",
+ "judul": "Bohemian Rhapsody",
+ "judulArti": "",
+ "koleksi": "populer",
+ "pencipta": "Freddie Mercury (Queen)",
+ "penciptaCatatan": "",
+ "tahun": "1975",
+ "bahasa": "Inggris",
+ "asal": "Inggris",
+ "ringkas": "\"Opera tiruan\" enam menit tentang seorang pemuda yang mengaku telah membunuh, lalu bergulat dengan rasa bersalah dan nasibnya. Mercury sendiri menolak menjelaskan maknanya.",
+ "makna": [
+  "Mercury hanya pernah berkata bahwa lagu ini tentang hubungan antarmanusia, dan bahwa pada dasarnya ini tiga lagu yang ia satukan. Selebihnya ia menyerahkan tafsir kepada pendengar.",
+  "Tafsir yang paling umum: pengakuan seorang pembunuh muda kepada ibunya, lalu detik-detik menjelang hukuman, ada yang mengaitkannya dengan novel Orang Asing karya Albert Camus. Tafsir lain membacanya sebagai cermin kehidupan pribadi Mercury, termasuk hubungannya dengan Mary Austin. Ada pula yang menganggap liriknya ditulis terutama agar pas dengan musiknya."
+ ],
+ "bagian": [
+  {
+   "label": "Pembuka",
+   "teks": "Bagian a cappella yang mempertanyakan apakah semua ini nyata atau khayalan."
+  },
+  {
+   "label": "Balada",
+   "teks": "Pengakuan kepada ibu: sebuah nyawa telah diambil, dan hidup terasa sudah hancur."
+  },
+  {
+   "label": "Bagian opera",
+   "teks": "Paduan suara yang saling bersahutan, seolah memperebutkan nasib si pemuda."
+  },
+  {
+   "label": "Bagian rock keras",
+   "teks": "Si pemuda melawan balik dan menolak diperlakukan semena-mena."
+  },
+  {
+   "label": "Penutup",
+   "teks": "Kembali tenang: pasrah, seolah tidak ada lagi yang benar-benar penting."
+  }
+ ],
+ "kisah": [
+  "Lagu ini direkam antara 24 Agustus dan September 1975 di lima studio. Karena pita 24 jalur penuh, rekaman harus digabung berulang kali sampai delapan generasi, dengan hampir 200 tumpukan rekaman suara. Bagian operanya saja makan waktu sekitar tiga minggu.",
+  "Lagu ini dirilis 31 Oktober 1975 sebagai singel pertama album A Night at the Opera, dengan durasi 5 menit 55 detik, jauh lebih panjang dari singel radio pada umumnya."
+ ],
+ "penciptaProfil": [
+  "Freddie Mercury adalah vokalis dan penulis lagu utama Queen. Ia wafat pada November 1991. Setelah kepergiannya, Bohemian Rhapsody dirilis ulang dan kembali menjadi nomor satu di Inggris selama lima minggu."
+ ],
+ "fakta": [
+  "Menjadi nomor satu di Inggris selama sembilan minggu dan lagu Natal nomor satu tahun 1975.",
+  "Adegan menggoyang kepala di film Wayne's World (1992) membuat lagu ini kembali populer di Amerika dan naik ke posisi 2.",
+  "Menjadi lagu abad ke-20 yang paling banyak diputar di layanan streaming setelah film biografi Queen tahun 2018.",
+  "Masuk Grammy Hall of Fame (2004) dan National Recording Registry AS (2022)."
+ ],
+ "sumber": [
+  {
+   "judul": "Wikipedia (Inggris): Bohemian Rhapsody",
+   "url": "https://en.wikipedia.org/wiki/Bohemian_Rhapsody"
+  }
+ ],
+ "diperbarui": "2026-12-09"
+}
