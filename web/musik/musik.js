@@ -17,6 +17,7 @@
   rotator();
   search();
   mode();
+  sing();
   usul();
   if (!reduce) addEventListener('DOMContentLoaded', motion);
 
@@ -120,6 +121,41 @@
     radios.forEach((r) => {
       if (saved && r.value === saved) r.checked = true;
       r.addEventListener('change', () => { try { localStorage.setItem('bmMode', r.value); } catch {} window.ScrollTrigger?.refresh(); });
+    });
+  }
+
+  // Format nyanyi: tandai baris yang sedang dinyanyikan, sembunyikan arti, dan huruf besar.
+  function sing() {
+    const box = document.querySelector('.bm-sing');
+    if (!box) return;
+    const items = [...box.querySelectorAll('.bm-stanza li')];
+    const store = (k, v) => { try { localStorage.setItem(k, v); } catch {} };
+    const read = (k) => { try { return localStorage.getItem(k); } catch { return null; } };
+    const mark = (li, focus) => {
+      items.forEach((x) => x.removeAttribute('aria-current'));
+      li.setAttribute('aria-current', 'true');
+      const btn = li.querySelector('.bm-ly');
+      if (focus) btn.focus({ preventScroll: true });
+      btn.scrollIntoView({ block: 'center', behavior: reduce ? 'auto' : 'smooth' });
+    };
+    items.forEach((li, i) => {
+      const btn = li.querySelector('.bm-ly');
+      btn.addEventListener('click', () => (li.getAttribute('aria-current') ? li.removeAttribute('aria-current') : mark(li)));
+      btn.addEventListener('keydown', (e) => {
+        const step = e.key === 'ArrowDown' ? 1 : e.key === 'ArrowUp' ? -1 : 0;
+        if (!step) return;
+        const next = items[i + step]; if (!next) return;
+        e.preventDefault(); mark(next, true);
+      });
+    });
+    const big = document.getElementById('bmBig');
+    const setBig = (on) => { box.classList.toggle('is-big', on); big.setAttribute('aria-pressed', String(on)); };
+    setBig(read('bmBig') === '1');
+    big.addEventListener('click', () => { const on = big.getAttribute('aria-pressed') !== 'true'; setBig(on); store('bmBig', on ? '1' : '0'); window.ScrollTrigger?.refresh(); });
+    const saved = read('bmSing');
+    box.querySelectorAll('input[name="bmSing"]').forEach((r) => {
+      if (saved && r.value === saved) r.checked = true;
+      r.addEventListener('change', () => { store('bmSing', r.value); window.ScrollTrigger?.refresh(); });
     });
   }
 
