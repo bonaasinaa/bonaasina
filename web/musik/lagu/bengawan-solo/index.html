@@ -43,7 +43,7 @@
   <link rel="preload" href="/fonts/libre-caslon-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/fonts.css?v=20261024a">
   <link rel="stylesheet" href="/css/site.css?v=20261209a">
-  <link rel="stylesheet" href="/musik/musik.css?v=20261209b">
+  <link rel="stylesheet" href="/musik/musik.css?v=20261209c">
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="stylesheet" href="/css/pwa.css?v=20261029k">
   <script src="/js/pwa.js?v=20261030a" defer></script>
@@ -85,6 +85,24 @@
           <h2 id="maknaTitle">Makna &amp; filosofi</h2>
           <p>Bengawan Solo menggambarkan perjalanan sungai, dari mata air yang dikelilingi pegunungan sampai airnya mengalir jauh ke laut, dan perahu yang dulu hilir mudik membawa dagangan.</p>
           <p>Bagi Gesang, sungai itu lambang ketahanan budaya Jawa di masa sulit. Ia mengaku sejak kecil bermimpi menulis lagu pujian untuk sungai tersebut.</p>
+        </section>
+
+        <section class="bm-part bm-arti" aria-labelledby="bagianTitle">
+          <div class="bm-arti__head">
+            <h2 id="bagianTitle">Arti per bagian</h2>
+            <fieldset class="bm-mode">
+              <legend class="sr-only">Tampilan arti per bagian</legend>
+              <input type="radio" name="bmMode" id="bmModeDua" value="dua" checked><label for="bmModeDua">Dengan kutipan</label>
+              <input type="radio" name="bmMode" id="bmModeId" value="id"><label for="bmModeId">Penjelasan saja</label>
+            </fieldset>
+          </div>
+          <p class="bm-note">Kutipan pembuka tiap bagian, lalu artinya dengan kata-kata kami. Lirik lengkap tidak kami muat karena lagu ini masih dilindungi hak cipta.</p>
+          <ol class="bm-verses">
+            <li class="bm-verse"><strong class="bm-verse__label">Bait 1</strong><div class="bm-verse__grid"><p class="bm-verse__asli" lang="id"><span>Bengawan Solo, riwayatmu ini</span></p><p class="bm-verse__arti">Penyanyi menyapa sungai itu dan riwayatnya yang sejak dulu menjadi perhatian manusia.</p></div></li>
+            <li class="bm-verse"><strong class="bm-verse__label">Bait 2</strong><div class="bm-verse__grid"><p class="bm-verse__asli" lang="id"><span>Musim kemarau tak seberapa airmu</span></p><p class="bm-verse__arti">Di musim kemarau airnya sedikit, di musim hujan airnya meluap sampai jauh.</p></div></li>
+            <li class="bm-verse"><strong class="bm-verse__label">Bait 3</strong><div class="bm-verse__grid"><p class="bm-verse__asli" lang="id"><span>Mata airmu dari Solo</span></p><p class="bm-verse__arti">Sumbernya di sekitar Solo, dikelilingi Gunung Seribu, lalu mengalir jauh sampai ke laut.</p></div></li>
+            <li class="bm-verse"><strong class="bm-verse__label">Bait 4</strong><div class="bm-verse__grid"><p class="bm-verse__asli" lang="id"><span>Itu perahu, riwayatmu dulu</span></p><p class="bm-verse__arti">Perahu-perahu para pedagang dulu selalu menumpang di sungai ini. Sungai menjadi jalur hidup orang banyak.</p></div></li>
+          </ol>
         </section>
 
         <section class="bm-part" aria-labelledby="kisahTitle">
@@ -178,6 +196,6 @@
   <script src="/vendor/ScrollTrigger.min.js" defer></script>
   <script src="/vendor/lenis.min.js" defer></script>
   <script src="/js/nav.js?v=20261024a" defer></script>
-  <script src="/musik/musik.js?v=20261209b" defer></script>
+  <script src="/musik/musik.js?v=20261209c" defer></script>
 </body>
 </html>

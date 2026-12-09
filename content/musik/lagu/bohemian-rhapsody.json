@@ -16,22 +16,27 @@
  "bagian": [
   {
    "label": "Pembuka",
+   "asli": "Is this the real life?",
    "teks": "Bagian a cappella yang mempertanyakan apakah semua ini nyata atau khayalan."
   },
   {
    "label": "Balada",
+   "asli": "Mama, just killed a man",
    "teks": "Pengakuan kepada ibu: sebuah nyawa telah diambil, dan hidup terasa sudah hancur."
   },
   {
    "label": "Bagian opera",
+   "asli": "I see a little silhouetto of a man",
    "teks": "Paduan suara yang saling bersahutan, seolah memperebutkan nasib si pemuda."
   },
   {
    "label": "Bagian rock keras",
+   "asli": "So you think you can stone me",
    "teks": "Si pemuda melawan balik dan menolak diperlakukan semena-mena."
   },
   {
    "label": "Penutup",
+   "asli": "Nothing really matters",
    "teks": "Kembali tenang: pasrah, seolah tidak ada lagi yang benar-benar penting."
   }
  ],

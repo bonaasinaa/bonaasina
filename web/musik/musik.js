@@ -16,6 +16,7 @@
 
   rotator();
   search();
+  mode();
   usul();
   if (!reduce) addEventListener('DOMContentLoaded', motion);
 
@@ -107,6 +108,18 @@
       document.querySelectorAll('[data-grup]').forEach((g) => { g.hidden = !g.querySelector('[data-cari]:not([hidden])'); });
       empty.hidden = shown > 0;
       window.ScrollTrigger?.refresh();
+    });
+  }
+
+  // Pilihan tampilan arti per bagian diingat untuk halaman lagu berikutnya.
+  function mode() {
+    const radios = document.querySelectorAll('input[name="bmMode"]');
+    if (!radios.length) return;
+    let saved = null;
+    try { saved = localStorage.getItem('bmMode'); } catch {}
+    radios.forEach((r) => {
+      if (saved && r.value === saved) r.checked = true;
+      r.addEventListener('change', () => { try { localStorage.setItem('bmMode', r.value); } catch {} window.ScrollTrigger?.refresh(); });
     });
   }
 

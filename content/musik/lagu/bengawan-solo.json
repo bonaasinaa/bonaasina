@@ -13,7 +13,28 @@
   "Bengawan Solo menggambarkan perjalanan sungai, dari mata air yang dikelilingi pegunungan sampai airnya mengalir jauh ke laut, dan perahu yang dulu hilir mudik membawa dagangan.",
   "Bagi Gesang, sungai itu lambang ketahanan budaya Jawa di masa sulit. Ia mengaku sejak kecil bermimpi menulis lagu pujian untuk sungai tersebut."
  ],
- "bagian": [],
+ "bagian": [
+  {
+   "label": "Bait 1",
+   "asli": "Bengawan Solo, riwayatmu ini",
+   "teks": "Penyanyi menyapa sungai itu dan riwayatnya yang sejak dulu menjadi perhatian manusia."
+  },
+  {
+   "label": "Bait 2",
+   "asli": "Musim kemarau tak seberapa airmu",
+   "teks": "Di musim kemarau airnya sedikit, di musim hujan airnya meluap sampai jauh."
+  },
+  {
+   "label": "Bait 3",
+   "asli": "Mata airmu dari Solo",
+   "teks": "Sumbernya di sekitar Solo, dikelilingi Gunung Seribu, lalu mengalir jauh sampai ke laut."
+  },
+  {
+   "label": "Bait 4",
+   "asli": "Itu perahu, riwayatmu dulu",
+   "teks": "Perahu-perahu para pedagang dulu selalu menumpang di sungai ini. Sungai menjadi jalur hidup orang banyak."
+  }
+ ],
  "kisah": [
   "Gesang menulis lagu ini pada 1940, saat berusia 23 tahun dan hidup serba kekurangan. Melodinya ia susun dengan seruling, dalam gaya keroncong.",
   "Pada masa pendudukan Jepang, lagu ini disukai tentara Jepang dan para tawanan Belanda. Setelah perang, lagu ini populer di Jepang; rekaman Toshi Matsuda tahun 1947 termasuk yang awal meledak di sana."

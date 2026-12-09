@@ -13,7 +13,28 @@
   "Yesterday umumnya dibaca sebagai lagu patah hati: seseorang pergi, dan si penyanyi tidak tahu salahnya di mana. Kemarin menjadi lambang masa ketika masalah terasa jauh.",
   "McCartney kemudian mengatakan salah satu barisnya mungkin berasal dari kenangan masa kecil, bukan dari kisah cinta, dan mengakui kaitan dengan kematian ibunya \"bisa saja\" benar."
  ],
- "bagian": [],
+ "bagian": [
+  {
+   "label": "Bait 1",
+   "asli": "Yesterday",
+   "teks": "Kemarin semua masalah terasa jauh. Kini masalah itu seperti menetap, dan ia ingin percaya pada hari kemarin."
+  },
+  {
+   "label": "Bait 2",
+   "asli": "Suddenly",
+   "teks": "Tiba-tiba ia merasa bukan lagi orang yang dulu. Ada bayangan yang menggantung di atasnya."
+  },
+  {
+   "label": "Bagian tengah",
+   "asli": "Why she had to go",
+   "teks": "Ia tidak tahu mengapa kekasihnya pergi tanpa berkata apa-apa. Ia merasa telah mengucapkan sesuatu yang salah."
+  },
+  {
+   "label": "Bait 3",
+   "asli": "Love was such an easy game to play",
+   "teks": "Dulu cinta terasa seperti permainan yang mudah. Kini ia butuh tempat untuk bersembunyi."
+  }
+ ],
  "kisah": [
   "McCartney mengaku melodinya datang dalam mimpi, di rumah keluarga kekasihnya saat itu, Jane Asher, di Wimpole Street, London. Ia langsung ke piano agar tidak lupa.",
   "Sebelum liriknya jadi, lagu ini diberi judul sementara \"Scrambled Eggs\" (telur orak-arik) dengan kata-kata asal. Rekamannya dibuat di Abbey Road pada 14 Juni 1965, dan kuartet gesek ditambahkan tiga hari kemudian."

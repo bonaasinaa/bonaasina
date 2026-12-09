@@ -107,6 +107,7 @@ Bonaasina punya dua bagian: **Bonaasina Kos** (beranda `/` dan semua halaman kos
 - **Gerak Bona Music** mengikuti beranda: judul hero naik baris demi baris, satu kata merah berganti (nyanyikan, rindukan, wariskan, hafalkan), kartu lagu muncul saat digulir, scroll halus Lenis. Halaman lagu punya garis progres baca merah di atas. Semua mati saat `prefers-reduced-motion`.
 - **Kartu lagu:** kartu lagu Batak diberi pita ulos merah-emas di atasnya, kartu lagu populer pita tinta. Di layar lebar tiga lagu sorotan disusun seperti kartu yang dikipas; di HP jadi deret geser.
 - **Halaman lagu dibuat dari data**, bukan ditulis tangan: isi di `content/musik/lagu/<slug>.json`, lalu `node scripts/musik-build.mjs` membuat `web/musik/lagu/<slug>/`, daftar `/musik/lagu/`, kartu di `/musik/`, dan sitemap. Jangan menyunting HTML hasilnya langsung.
+- **Arti per bagian** punya sakelar "Dengan kutipan / Penjelasan saja" (radio + CSS `:has()`, pilihan diingat di localStorage). Kolom kutipan menyempit dan memudar, bukan lompat. Lagu berhak cipta hanya boleh memuat kutipan pembuka satu baris (maks. 8 kata) per bagian; pembuat halaman menolak yang lebih panjang. Lirik penuh hanya untuk lagu yang ditandai `"bebasHak": true` setelah statusnya dipastikan.
 - Aturan isi Bona Music: tanpa lirik lengkap dan tanpa terjemahan lengkap, kutipan paling banyak 1 sampai 2 baris dengan nama pencipta, sumber dicantumkan, diperiksa orang sebelum terbit.
 
 ## Catatan teknis

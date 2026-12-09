@@ -3,8 +3,8 @@
  "judul": "Sinanggar Tulo",
  "judulArti": "",
  "koleksi": "batak",
- "pencipta": "Lagu rakyat, pencipta tidak tercatat",
- "penciptaCatatan": "",
+ "pencipta": "Diperdebatkan",
+ "penciptaCatatan": "Kompas.com dan Sonora menyebut lagu ini ciptaan S. Dis (Siddik Sitompul). Sumber lain, termasuk Tirto dan Gramedia, menyebutnya lagu daerah tanpa nama pencipta.",
  "tahun": "Tidak tercatat",
  "bahasa": "Batak Toba",
  "asal": "Sumatera Utara",
@@ -13,15 +13,32 @@
   "Lagu ini bercerita tentang seorang pemuda yang kesal karena harus menuruti keinginan ibunya: ia diminta mendekati dan menikahi perempuan bermarga Tobing, marga ibunya sendiri.",
   "Dalam adat Batak Toba, anak perempuan dari saudara laki-laki ibu (tulang) disebut pariban dan secara adat dianggap pasangan yang pantas. Sinanggar Tulo memotret tarik-menarik yang akrab bagi banyak keluarga Batak: harapan orang tua dan adat di satu sisi, pilihan hati anak di sisi lain."
  ],
- "bagian": [],
+ "bagian": [
+  {
+   "label": "Refrein",
+   "asli": "Sinanggar tullo tullo a tullo",
+   "teks": "Seruan berirama yang diulang-ulang untuk menghidupkan tarian. Menurut sumber yang kami periksa, kata-kata ini tidak punya arti harfiah."
+  },
+  {
+   "label": "Bait 1",
+   "asli": "Tu di ama luluan",
+   "teks": "Ke mana harus dicari ranting kering untuk kayu bakar? Ke mana harus dicari gadis boru Tobing untuk dijadikan teman hidup? Ranting di sini kiasan untuk calon istri."
+  },
+  {
+   "label": "Bait 2",
+   "asli": "Bidang bulung ni rimbang",
+   "teks": "Dibuka dengan sampiran tentang lebarnya daun rimbang dan daun pohon jarak. Isinya: ibu terus berpesan bahwa ia harus menikahi putri tulang, yaitu paribannya."
+  }
+ ],
  "kisah": [
-  "Sinanggar Tulo termasuk lagu daerah Sumatera Utara yang paling dikenal di luar tanah Batak, dan sering dipakai untuk mengiringi tari tortor. Kami belum menemukan sumber yang mencatat siapa penciptanya atau kapan lagu ini mulai dinyanyikan."
+  "Sinanggar Tulo termasuk lagu daerah Sumatera Utara yang paling dikenal di luar tanah Batak, dan sering dipakai untuk mengiringi tari tortor. Versi Viky Sianipar (2018) ikut membuatnya dikenal generasi baru."
  ],
  "penciptaProfil": [
-  "Pencipta lagu ini tidak tercatat dalam sumber yang kami periksa. Lagu ini diwariskan sebagai lagu rakyat."
+  "Siapa penciptanya belum tuntas. Beberapa media menyebut S. Dis, nama pena Siddik Sitompul, komponis yang juga dikaitkan dengan O Tano Batak dan Butet. Media lain hanya menyebutnya lagu daerah Batak Toba. Kami belum menemukan rekaman atau dokumen asli yang memastikannya. Bila Anda punya, kabari kami."
  ],
  "fakta": [
-  "Pariban adalah istilah kekerabatan Batak, bukan nama orang.",
+  "Pariban adalah istilah kekerabatan Batak, bukan nama orang. Pariban seorang laki-laki adalah putri dari tulang, saudara laki-laki ibunya.",
+  "Liriknya beredar dalam lebih dari satu versi. Sebagian situs memuat bait berhitung \"sada dua tolu\" (satu, dua, tiga) dan bait penutup berisi harapan panjang umur.",
   "Iramanya yang riang membuat lagu ini sering dibawakan bersama tortor dan di acara sekolah."
  ],
  "sumber": [
@@ -36,6 +53,18 @@
   {
    "judul": "HaiBunda: 15 lagu Batak populer dan maknanya",
    "url": "https://www.haibunda.com/parenting/20230531125215-61-306826/15-lagu-batak-populer-sejak-lama-kini-lengkap-dengan-makna-untuk-diajarkan-ke-anak"
+  },
+  {
+   "judul": "Kompas.com: Sinanggar Tulo, lagu daerah Sumatera Utara",
+   "url": "https://medan.kompas.com/read/2022/08/18/225103978/sinanggar-tulo-lagu-daerah-sumatera-utara"
+  },
+  {
+   "judul": "Sonora.id: Makna lagu Sinanggar Tulo",
+   "url": "https://www.sonora.id/read/423926979/makna-lagu-sinanggar-tulo-dari-sumatra-utara"
+  },
+  {
+   "judul": "Tirto: Lirik, makna, dan asal-usul Sinanggar Tulo",
+   "url": "https://tirto.id/lirik-lagu-daerah-sinanggar-tulo-dari-sumut-makna-asal-usulnya-gnX7"
   }
  ],
  "diperbarui": "2026-12-09"
