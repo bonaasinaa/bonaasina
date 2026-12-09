@@ -61,6 +61,25 @@ p { margin: 0; }
 .btn--block { width: 100%; }
 .btn[disabled] { opacity: .55; cursor: progress; }
 
+/* Pemilih dua dunia: Bonaasina Kos dan Bona Music. Tidak lengket, supaya nav tetap jadi kepala halaman. */
+.worlds {
+  display: flex; align-items: stretch; gap: 4px;
+  padding: 0 max(var(--gutter), calc((100% - var(--max)) / 2 + var(--gutter)));
+  background: var(--paper); border-bottom: 1px solid var(--line); font-size: 13px;
+}
+.worlds a { position: relative; display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 0 12px; color: var(--ijuk); font-weight: 600; text-decoration: none; }
+.worlds a:first-child { padding-left: 0; }
+.worlds a::before { content: ""; width: 6px; height: 6px; transform: rotate(45deg); background: var(--line-strong); }
+.worlds a::after { content: ""; position: absolute; inset: -4px 0; } /* area tekan 44px tanpa menambah tinggi pita */
+.worlds a:hover { color: var(--ink); }
+.worlds a[aria-current] { color: var(--ink); }
+.worlds a[aria-current]::before { background: var(--red); }
+.worlds--dark { background: #1A0F0A; border-bottom-color: rgba(247, 237, 227, .14); }
+.worlds--dark a { color: rgba(247, 237, 227, .72); }
+.worlds--dark a:hover, .worlds--dark a[aria-current] { color: var(--cream); }
+.worlds--dark a::before { background: rgba(247, 237, 227, .3); }
+.worlds--dark a[aria-current]::before { background: #D9534A; }
+
 /* Bar ketersediaan */
 .availability {
   display: flex; justify-content: center; align-items: center; gap: 8px; flex-wrap: wrap;

@@ -95,6 +95,17 @@ Contoh yang sudah dipakai dan menjadi acuan nada:
 
 Yang dihindari: kata seperti "solusi", "terpercaya", "modern dan canggih", "harga terjangkau" tanpa angka. Sebut nominal dan periode, atau tidak usah sama sekali.
 
+## Pemilih dua dunia dan Bona Music
+
+Bonaasina punya dua bagian: **Bonaasina Kos** (beranda `/` dan semua halaman kos) dan **Bona Music** (`/musik/`, pusat info lagu). Beranda kos tetap di `/` supaya calon penyewa tidak butuh klik tambahan dan peringkat Google beranda tidak berubah.
+
+- **Pemilih** (`.worlds` di `web/css/site.css`): pita tipis 36 px di paling atas halaman publik, tidak lengket. Penanda aktif belah ketupat merah, sama dengan `.eyebrow`, supaya terasa bagian dari motif ulos. Varian `--dark` untuk Bona Music.
+- **Bona Music** memakai palet, huruf, skala, dan radius yang sama. Bedanya satu: panggung gelap (`--ink`) di pembuka dan kaki halaman, karena musik dibaca sebagai panggung, sementara kos dibaca sebagai rumah. Bagian isi tetap krem dan gading supaya teks panjang nyaman dibaca.
+- **Motif Bona Music:** paranada lima garis dengan not berbentuk belah ketupat dari pita ulos. Satu not merah sebagai aksen. Not muncul berurutan sekali saat halaman dibuka (layar lebar saja, mati saat `prefers-reduced-motion`).
+- Merah di atas panggung gelap memakai `#D9534A` (merah ulos yang dicerahkan) karena `--red` terlalu gelap di atas tinta. Hanya untuk penanda, bukan teks kecil.
+- **Logo Bona Music belum ada.** Sementara memakai teks "Bona *Music*" dengan huruf Libre Caslon. Ganti bila pemilik sudah punya logo.
+- Aturan isi Bona Music: tanpa lirik lengkap dan tanpa terjemahan lengkap, kutipan paling banyak 1 sampai 2 baris dengan nama pencipta, sumber dicantumkan, diperiksa orang sebelum terbit.
+
 ## Catatan teknis
 
 - Tanpa build. HTML, CSS, dan JS statis di `web/`, diunggah apa adanya ke Cloudflare Pages.

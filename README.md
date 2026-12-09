@@ -12,6 +12,7 @@ Website untuk calon penyewa, admin untuk pemilik, dan dashboard untuk penghuni.
 | Admin | `/admin/` | Pemilik Bonaasina: menu Kos Sekitar (reservasi, persetujuan & refund, mitra kos, pemilik kos, fee & aturan, notifikasi), kamar, penghuni & akun login, kontrak, kondisi kamar, tagihan & kuitansi, pengumuman, piket, kerusakan, survei, daftar tunggu, laporan, log |
 | Dashboard penghuni | `/penghuni/` | Penghuni: tagihan & kuitansi PDF, kontrak digital, kondisi kamar, piket, pengumuman, lapor kerusakan, kartu penghuni |
 | Cek keaslian | `/cek/?k=…` | Siapa saja: memindai QR kartu penghuni/kuitansi |
+| Bona Music | `/musik/` | Siapa saja: pusat info lagu (makna, kisah, pencipta, fakta) dalam bahasa Indonesia. Tahap awal: halaman perkenalan + usulan lagu lewat WhatsApp. Pemilih *Bonaasina Kos / Bona Music* ada di atas semua halaman publik |
 | Live chat | tombol chat di `/`, `/kos-sekitar/`, `/titip/`, `/sekitar/`, `/mitra/`; admin menu *Live chat* | Calon penyewa: tanya lewat website (bot menjawab dulu, lalu admin) sebagai alternatif WhatsApp |
 
 `/portal/` lama hanya mengalihkan ke `/penghuni/` (link portal lama sudah tidak berlaku).
@@ -158,7 +159,11 @@ Penghasilan kos dikecualikan dari PPh final 10% sewa bangunan (PP 34/2017 Pasal 
 
 ## Analitik & log aktivitas
 - **Google Analytics 4**: ID di `web/js/config.js` (`ga4Id`). `web/js/analytics.js` mengirim page view dengan alamat bersih (tanpa `#` dan `?`), jadi parameter seperti kode `?k=` tidak terkirim. Dashboard penghuni mengirim page view per menu (`/penghuni/<menu>`). Admin mengirim page view per menu (`/admin/<menu>`). Event: `generate_lead` (formulir survei terkirim), `contact_whatsapp` (klik tautan WA), `page_not_found`.
-- **Log aktivitas** (menu admin *Log aktivitas*, tabel `activity_log`): login/keluar dan percobaan gagal, semua perubahan data oleh admin, unduhan & bukti bayar yang dibuka, aktivitas penghuni di dashboard (login, bukti bayar, persetujuan kontrak, piket, unduhan), serta permintaan survei & daftar tunggu. Disimpan 180 hari, dihapus otomatis.
-
-## Memeriksa halaman per kos
-Halaman `/kos/<slug>/` adalah berkas statis, jadi harganya snapshot. Jalankan `node scripts/kos-pages.mjs` sebelum rilis atau berkala: skrip ini membandingkan harga, jumlah kamar, dan kamar kosong di halaman dengan data API, lalu keluar dengan kode 1 bila berbeda. Harga baru tetap baru tayang setelah perubahannya di-merge.
+- **Log aktivitas** (menu admin *Log aktivitas*, tabel `activity_log`): login/keluar dan percobaan gagal, semua perubahan data oleh admin, unduhan & bukti bayar yang dibuka, aktivitas penghuni di dashboard (login, bukti bayar, persetujuan kontrak, piket, unduhan), serta permintaan survei & daftar tunggu. Disimpan 180 hari, dihapus otomatis.
+
+
+
+## Memeriksa halaman per kos
+
+Halaman `/kos/<slug>/` adalah berkas statis, jadi harganya snapshot. Jalankan `node scripts/kos-pages.mjs` sebelum rilis atau berkala: skrip ini membandingkan harga, jumlah kamar, dan kamar kosong di halaman dengan data API, lalu keluar dengan kode 1 bila berbeda. Harga baru tetap baru tayang setelah perubahannya di-merge.
+
