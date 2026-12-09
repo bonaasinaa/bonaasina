@@ -104,6 +104,9 @@ Bonaasina punya dua bagian: **Bonaasina Kos** (beranda `/` dan semua halaman kos
 - **Motif Bona Music:** paranada lima garis dengan not berbentuk belah ketupat dari pita ulos. Satu not merah sebagai aksen. Not muncul berurutan sekali saat halaman dibuka (layar lebar saja, mati saat `prefers-reduced-motion`).
 - Merah di atas panggung gelap memakai `#D9534A` (merah ulos yang dicerahkan) karena `--red` terlalu gelap di atas tinta. Hanya untuk penanda, bukan teks kecil.
 - **Logo Bona Music belum ada.** Sementara memakai teks "Bona *Music*" dengan huruf Libre Caslon. Ganti bila pemilik sudah punya logo.
+- **Gerak Bona Music** mengikuti beranda: judul hero naik baris demi baris, satu kata merah berganti (nyanyikan, rindukan, wariskan, hafalkan), kartu lagu muncul saat digulir, scroll halus Lenis. Halaman lagu punya garis progres baca merah di atas. Semua mati saat `prefers-reduced-motion`.
+- **Kartu lagu:** kartu lagu Batak diberi pita ulos merah-emas di atasnya, kartu lagu populer pita tinta. Di layar lebar tiga lagu sorotan disusun seperti kartu yang dikipas; di HP jadi deret geser.
+- **Halaman lagu dibuat dari data**, bukan ditulis tangan: isi di `content/musik/lagu/<slug>.json`, lalu `node scripts/musik-build.mjs` membuat `web/musik/lagu/<slug>/`, daftar `/musik/lagu/`, kartu di `/musik/`, dan sitemap. Jangan menyunting HTML hasilnya langsung.
 - Aturan isi Bona Music: tanpa lirik lengkap dan tanpa terjemahan lengkap, kutipan paling banyak 1 sampai 2 baris dengan nama pencipta, sumber dicantumkan, diperiksa orang sebelum terbit.
 
 ## Catatan teknis

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Bona Music: arti, kisah, dan pencipta lagu | Bonaasina</title>
-  <meta name="description" content="Bona Music menjelaskan makna, kisah, filosofi, dan pencipta lagu dalam bahasa Indonesia, dimulai dari lagu Batak. Sedang disiapkan, usulkan lagu yang ingin Anda pahami.">
+  <meta name="description" content="Bona Music menjelaskan makna, kisah, filosofi, dan pencipta lagu dalam bahasa Indonesia: lagu Batak seperti Butet dan O Tano Batak, sampai lagu populer seperti Bengawan Solo.">
   <link rel="canonical" href="https://bonaasina.my.id/musik/">
   <meta name="theme-color" content="#24160F">
   <meta property="og:type" content="website">
@@ -12,7 +12,7 @@
   <meta property="og:site_name" content="Bonaasina">
   <meta property="og:url" content="https://bonaasina.my.id/musik/">
   <meta property="og:title" content="Bona Music: arti di balik lagu yang kita nyanyikan">
-  <meta property="og:description" content="Makna, kisah, filosofi, dan pencipta lagu, dijelaskan dalam bahasa Indonesia. Dimulai dari lagu Batak.">
+  <meta property="og:description" content="Makna, kisah, filosofi, dan pencipta lagu, dijelaskan dalam bahasa Indonesia. Lagu Batak dan lagu populer.">
   <meta property="og:image" content="https://bonaasina.my.id/assets/img/logo-bonaasina.png">
   <meta name="twitter:card" content="summary">
   <link rel="icon" href="/assets/img/icon-32.png" sizes="32x32">
@@ -20,7 +20,7 @@
   <link rel="preload" href="/fonts/libre-caslon-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/fonts.css?v=20261024a">
   <link rel="stylesheet" href="/css/site.css?v=20261209a">
-  <link rel="stylesheet" href="/musik/musik.css?v=20261209a">
+  <link rel="stylesheet" href="/musik/musik.css?v=20261209b">
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="stylesheet" href="/css/pwa.css?v=20261029k">
   <script src="/js/pwa.js?v=20261030a" defer></script>
@@ -36,42 +36,53 @@
   <header class="nav bm-nav" id="nav">
     <a class="nav__brand bm-brand" href="/musik/" aria-label="Bona Music, ke awal halaman">Bona <em>Music</em></a>
     <nav class="nav__links" aria-label="Menu Bona Music">
-      <a href="#susunan">Isi halaman lagu</a>
+      <a href="/musik/lagu/">Semua lagu</a>
       <a href="#cara">Cara kami menulis</a>
-      <a href="#mulai">Lagu pertama</a>
+      <a href="#susunan">Isi halaman lagu</a>
     </nav>
     <a class="btn btn--red btn--sm nav__cta" href="#usul">Usulkan lagu</a>
   </header>
 
   <main id="isi">
     <section class="bm-hero" aria-labelledby="bmTitle">
+      <!-- Paranada melintang penuh di belakang panggung: motif Bona Music. -->
+      <svg class="bm-hero__staff" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <line x1="0" y1="20" x2="1440" y2="20"/><line x1="0" y1="60" x2="1440" y2="60"/><line x1="0" y1="100" x2="1440" y2="100"/><line x1="0" y1="140" x2="1440" y2="140"/><line x1="0" y1="180" x2="1440" y2="180"/>
+      </svg>
       <div class="bm-hero__copy">
-        <p class="bm-status"><span aria-hidden="true"></span>Sedang disiapkan</p>
-        <h1 id="bmTitle" class="bm-hero__title">Arti di balik lagu yang kita nyanyikan.</h1>
-        <p class="bm-hero__lead">Bona Music menjelaskan makna, kisah, filosofi, dan pencipta sebuah lagu dalam bahasa Indonesia. Kami mulai dari lagu Batak, lalu lagu yang paling sering dicari artinya.</p>
+        <p class="bm-status"><span aria-hidden="true"></span><!-- jumlah:mulai -->10 lagu sudah dibahas<!-- jumlah:selesai --></p>
+        <h1 id="bmTitle" class="bm-hero__title">
+          <span class="bm-line"><span class="bm-line__in">Arti di balik lagu</span></span>
+          <span class="bm-line"><span class="bm-line__in">yang kita <span class="bm-rot" id="bmRot" data-words="nyanyikan,rindukan,wariskan,hafalkan"><span class="bm-rot__word">nyanyikan</span></span>.</span></span>
+        </h1>
+        <p class="bm-hero__lead">Makna, kisah, filosofi, dan pencipta sebuah lagu, dijelaskan dalam bahasa Indonesia. Dari lagu Batak yang dinyanyikan di kampung dan perantauan, sampai lagu populer yang sering dicari artinya.</p>
         <div class="bm-hero__ctas">
-          <a class="btn btn--red" href="#usul">Usulkan lagu</a>
-          <a class="btn bm-btn--line" href="#cara">Cara kami menulis</a>
+          <a class="btn btn--red" href="/musik/lagu/">Jelajahi semua lagu</a>
+          <a class="btn bm-btn--line" href="#usul">Usulkan lagu</a>
         </div>
       </div>
-      <!-- Paranada dengan not belah ketupat: motif ulos yang dibaca sebagai melodi. -->
-      <svg class="bm-staff" viewBox="0 -10 640 200" role="presentation" aria-hidden="true" focusable="false">
-        <g class="bm-staff__lines">
-          <line x1="0" y1="60" x2="640" y2="60"/><line x1="0" y1="85" x2="640" y2="85"/><line x1="0" y1="110" x2="640" y2="110"/><line x1="0" y1="135" x2="640" y2="135"/><line x1="0" y1="160" x2="640" y2="160"/>
-        </g>
-        <g class="bm-staff__notes">
-          <path d="M70 147 83 160 70 173 57 160Z"/>
-          <path d="M150 122 163 135 150 148 137 135Z"/>
-          <path d="M230 97 243 110 230 123 217 110Z"/>
-          <path class="is-accent" d="M310 72 323 85 310 98 297 85Z"/>
-          <path d="M390 97 403 110 390 123 377 110Z"/>
-          <path d="M470 47 483 60 470 73 457 60Z"/>
-          <path d="M550 72 563 85 550 98 537 85Z"/>
-        </g>
-        <g class="bm-staff__stems">
-          <line x1="83" y1="160" x2="83" y2="96"/><line x1="163" y1="135" x2="163" y2="71"/><line x1="243" y1="110" x2="243" y2="46"/><line x1="323" y1="85" x2="323" y2="21"/><line x1="403" y1="110" x2="403" y2="46"/><line x1="483" y1="60" x2="483" y2="4"/><line x1="563" y1="85" x2="563" y2="21"/>
-        </g>
-      </svg>
+      <div class="bm-fan" aria-label="Lagu pilihan">
+        <!-- sorot:mulai -->
+        <a class="bm-fan__card bm-fan__card--1" href="/musik/lagu/butet/">
+          <span class="bm-card__kol" data-k="batak">Lagu Batak</span>
+          <strong>Butet</strong>
+          <em>&quot;Butet&quot; adalah panggilan sayang untuk anak perempuan dalam bahasa Batak.</em>
+          <span class="bm-fan__oleh">Diperdebatkan</span>
+        </a>
+        <a class="bm-fan__card bm-fan__card--2" href="/musik/lagu/o-tano-batak/">
+          <span class="bm-card__kol" data-k="batak">Lagu Batak</span>
+          <strong>O Tano Batak</strong>
+          <em>&quot;Wahai Tanah Batak.&quot;</em>
+          <span class="bm-fan__oleh">Siddik Sitompul (S. Dis)</span>
+        </a>
+        <a class="bm-fan__card bm-fan__card--3" href="/musik/lagu/bengawan-solo/">
+          <span class="bm-card__kol" data-k="populer">Lagu populer</span>
+          <strong>Bengawan Solo</strong>
+          <em>Nama sungai terpanjang di Pulau Jawa.</em>
+          <span class="bm-fan__oleh">Gesang Martohartono</span>
+        </a>
+        <!-- sorot:selesai -->
+      </div>
     </section>
 
     <div class="ulos bm-ulos" aria-hidden="true">
@@ -82,61 +93,104 @@
       </div>
     </div>
 
+    <section class="section section--loose bm-latest" id="lagu" aria-labelledby="laguTitle">
+      <div class="section__head section__head--split" data-reveal>
+        <div>
+          <h2 id="laguTitle">Baru dibahas.</h2>
+          <p>Setiap lagu punya satu halaman: makna singkat, kisah, pencipta, fakta, dan sumbernya.</p>
+        </div>
+        <a class="btn btn--ghost" href="/musik/lagu/">Lihat semua lagu</a>
+      </div>
+      <!-- lagu:mulai -->
+      <ul class="bm-cards">
+          <li data-cari="anakhonhi do hamoraon di ahu &quot;anakku adalah kekayaanku.&quot; nahum situmorang"><a class="bm-card" href="/musik/lagu/anakhonhi-do-hamoraon-di-ahu/">
+            <span class="bm-card__kol" data-k="batak">Lagu Batak</span>
+            <strong class="bm-card__judul">Anakhonhi Do Hamoraon Di Ahu</strong>
+            <span class="bm-card__oleh">Nahum Situmorang</span>
+            <span class="bm-card__ringkas">Pengakuan orang tua bahwa anak adalah harta paling berharga, lebih dari emas dan kedudukan, sehingga berutang dan direndahkan orang pun rela ditanggung demi anak bisa sekolah dan berhasil.</span>
+          </a></li>
+          <li data-cari="butet &quot;butet&quot; adalah panggilan sayang untuk anak perempuan dalam bahasa batak. diperdebatkan"><a class="bm-card" href="/musik/lagu/butet/">
+            <span class="bm-card__kol" data-k="batak">Lagu Batak</span>
+            <strong class="bm-card__judul">Butet</strong>
+            <span class="bm-card__oleh">Diperdebatkan</span>
+            <span class="bm-card__ringkas">Lagu perjuangan berbentuk nyanyian penidur: seorang anak perempuan diminta bersabar karena ayahnya sedang bergerilya melawan penjajah, dan diyakinkan bahwa sang ayah akan pulang setelah musuh kalah.</span>
+          </a></li>
+          <li data-cari="lissoi  nahum situmorang"><a class="bm-card" href="/musik/lagu/lissoi/">
+            <span class="bm-card__kol" data-k="batak">Lagu Batak</span>
+            <strong class="bm-card__judul">Lissoi</strong>
+            <span class="bm-card__oleh">Nahum Situmorang</span>
+            <span class="bm-card__ringkas">Ajakan kepada kawan-kawan untuk melupakan beban sejenak: bernyanyi, menari, dan minum tuak bersama.</span>
+          </a></li>
+          <li data-cari="bengawan solo nama sungai terpanjang di pulau jawa. gesang martohartono"><a class="bm-card" href="/musik/lagu/bengawan-solo/">
+            <span class="bm-card__kol" data-k="populer">Lagu populer</span>
+            <strong class="bm-card__judul">Bengawan Solo</strong>
+            <span class="bm-card__oleh">Gesang Martohartono</span>
+            <span class="bm-card__ringkas">Lagu keroncong yang memuji Sungai Bengawan Solo: dari mata airnya di pegunungan sampai bermuara ke laut, sungai ini menjadi saksi hidup orang Jawa dari masa ke masa.</span>
+          </a></li>
+          <li data-cari="bohemian rhapsody  freddie mercury (queen)"><a class="bm-card" href="/musik/lagu/bohemian-rhapsody/">
+            <span class="bm-card__kol" data-k="populer">Lagu populer</span>
+            <strong class="bm-card__judul">Bohemian Rhapsody</strong>
+            <span class="bm-card__oleh">Freddie Mercury (Queen)</span>
+            <span class="bm-card__ringkas">&quot;Opera tiruan&quot; enam menit tentang seorang pemuda yang mengaku telah membunuh, lalu bergulat dengan rasa bersalah dan nasibnya. Mercury sendiri menolak menjelaskan maknanya.</span>
+          </a></li>
+          <li data-cari="hallelujah &quot;pujilah tuhan&quot; (dari bahasa ibrani). leonard cohen"><a class="bm-card" href="/musik/lagu/hallelujah/">
+            <span class="bm-card__kol" data-k="populer">Lagu populer</span>
+            <strong class="bm-card__judul">Hallelujah</strong>
+            <span class="bm-card__oleh">Leonard Cohen</span>
+            <span class="bm-card__ringkas">Lagu tentang cinta, iman, dan kegagalan manusia yang memakai kisah Alkitab. Seruan &quot;haleluya&quot; di dalamnya bisa berupa pujian yang gembira, bisa juga pujian yang patah.</span>
+          </a></li>
+      </ul>
+      <!-- lagu:selesai -->
+    </section>
+
     <section class="section section--loose bm-anatomy" id="susunan" aria-labelledby="susunanTitle">
-      <div class="bm-anatomy__text">
+      <div class="bm-anatomy__text" data-reveal>
         <h2 id="susunanTitle">Satu lagu, satu halaman yang tuntas.</h2>
-        <p>Setiap halaman lagu menjawab pertanyaan yang biasanya membuat orang mencari: lagu ini tentang apa, kenapa ditulis, siapa penciptanya, dan apa yang menarik dari perjalanannya.</p>
+        <p>Setiap halaman menjawab pertanyaan yang membuat orang mencari: lagu ini tentang apa, kenapa ditulis, siapa penciptanya, dan apa yang menarik dari perjalanannya.</p>
         <p>Lirik lengkap tetap Anda dengar dan baca di layanan resmi. Kami menautkannya dari setiap halaman.</p>
       </div>
-      <figure class="bm-sheet" aria-labelledby="sheetCap">
+      <!-- contoh:mulai -->
+      <figure class="bm-sheet" data-reveal aria-labelledby="sheetCap">
         <div class="bm-sheet__head">
-          <span class="bm-ph bm-ph--title"></span>
-          <span class="bm-ph bm-ph--meta"></span>
+          <span class="bm-card__kol">Lagu Batak</span>
+          <p class="bm-sheet__title">Butet</p>
+          <p class="bm-sheet__meta">&quot;Butet&quot; adalah panggilan sayang untuk anak perempuan dalam bahasa Batak.</p>
         </div>
+        <p class="bm-sheet__sum"><span class="bm-label">Makna singkat</span>Lagu perjuangan berbentuk nyanyian penidur: seorang anak perempuan diminta bersabar karena ayahnya sedang bergerilya melawan penjajah, dan diyakinkan bahwa sang ayah akan pulang setelah musuh kalah.</p>
         <ol class="bm-sheet__parts">
-          <li><strong>Makna singkat</strong><span>Dua sampai tiga kalimat untuk yang sedang terburu-buru.</span></li>
-          <li><strong>Arti per bagian</strong><span>Bait demi bait dijelaskan dengan kata-kata kami sendiri.</span></li>
-          <li><strong>Kisah &amp; filosofi</strong><span>Latar penciptaan, konteks budaya, dan nilai yang dibawa lagu.</span></li>
-          <li><strong>Pencipta</strong><span>Siapa yang menulis, kapan, dan lagu lain karyanya.</span></li>
-          <li><strong>Fakta lagu</strong><span>Rekaman, versi terkenal, dan kejadian di sekitarnya.</span></li>
-          <li><strong>Sumber</strong><span>Wawancara, buku, dan artikel yang kami pakai, dengan tautan.</span></li>
+          <li><strong>Makna &amp; filosofi</strong><span>Perpisahan keluarga dan tugas membela tanah air dalam satu nyanyian penidur.</span></li>
+          <li><strong>Arti per bagian</strong><span>5 bagian, dijelaskan dengan kata-kata kami.</span></li>
+          <li><strong>Kisah di balik lagu</strong><span>Gua Perjuangan di hutan Naga Timbul, menurut cerita yang beredar.</span></li>
+          <li><strong>Pencipta</strong><span>Dua versi: Siddik Sitompul, atau lagu rakyat tanpa nama.</span></li>
+          <li><strong>Sumber</strong><span>5 sumber, dengan tautan.</span></li>
         </ol>
-        <figcaption id="sheetCap">Susunan halaman lagu. Isi lagu pertama sedang ditulis.</figcaption>
+        <figcaption id="sheetCap"><a class="bm-sheet__link" href="/musik/lagu/butet/">Baca halaman Butet</a></figcaption>
       </figure>
+      <!-- contoh:selesai -->
     </section>
 
-    <section class="section bm-rules" id="cara" aria-labelledby="caraTitle">
-      <div class="section__head">
-        <h2 id="caraTitle">Cara kami menulis.</h2>
-        <p>Lima aturan yang kami pegang supaya isi Bona Music bisa dipercaya dan menghormati pencipta lagu.</p>
+    <section class="bm-rules" id="cara" aria-labelledby="caraTitle">
+      <div class="bm-rules__in">
+        <div class="bm-rules__head" data-reveal>
+          <h2 id="caraTitle">Cara kami menulis.</h2>
+          <p>Lima aturan supaya isi Bona Music bisa dipercaya dan tetap menghormati pencipta lagu.</p>
+        </div>
+        <ol class="bm-rules__list">
+          <li class="is-lead" data-reveal><h3>Ditulis sendiri, bukan disalin.</h3><p>Makna dan kisah lagu kami tulis dengan kata-kata sendiri, dari sumber yang bisa Anda periksa.</p></li>
+          <li data-reveal><h3>Kutipan pendek saja.</h3><p>Lirik lengkap tidak kami muat. Untuk itu ada tautan ke layanan resmi di setiap halaman.</p></li>
+          <li data-reveal><h3>Sumber selalu dicantumkan.</h3><p>Setiap halaman memuat daftar sumber dan tanggal terakhir diperbarui.</p></li>
+          <li data-reveal><h3>Yang belum pasti, kami sebut belum pasti.</h3><p>Bila sumber berbeda pendapat, misalnya soal siapa pencipta Butet, kedua versi kami tuliskan.</p></li>
+          <li data-reveal><h3>Koreksi kami tanggapi.</h3><p>Ada yang keliru, atau Anda pemegang hak lagu dan keberatan? Kabari kami lewat WhatsApp.</p></li>
+        </ol>
       </div>
-      <ol class="bm-rules__list">
-        <li class="is-lead"><h3>Ditulis sendiri, bukan disalin.</h3><p>Makna dan kisah lagu kami tulis dengan kata-kata sendiri dari sumber yang bisa diperiksa.</p></li>
-        <li><h3>Kutipan pendek saja.</h3><p>Paling banyak satu atau dua baris lirik, untuk dibahas, selalu dengan nama penciptanya. Lirik lengkap ada di tautan resmi.</p></li>
-        <li><h3>Sumber selalu dicantumkan.</h3><p>Setiap halaman memuat daftar sumber dan tanggal terakhir diperbarui.</p></li>
-        <li><h3>Diperiksa orang sebelum terbit.</h3><p>Alat bantu boleh dipakai untuk draf, tetapi tidak ada halaman yang terbit tanpa dibaca dan dicek orang.</p></li>
-        <li><h3>Koreksi kami tanggapi.</h3><p>Ada yang keliru, atau Anda pemegang hak lagu dan keberatan? Kabari kami lewat WhatsApp, kami periksa dan perbaiki atau turunkan.</p></li>
-      </ol>
-    </section>
-
-    <section class="section section--loose bm-start" id="mulai" aria-labelledby="mulaiTitle">
-      <div class="bm-start__head">
-        <h2 id="mulaiTitle">Kami mulai dari kampung sendiri.</h2>
-        <p>Bona Music lahir di Sipoholon, Tapanuli Utara. Urutan koleksi yang sedang kami siapkan:</p>
-      </div>
-      <ol class="bm-start__list">
-        <li><span class="bm-start__n">01</span><div><h3>Lagu Batak</h3><p>Lagu yang dinyanyikan di pesta, gereja, dan perantauan, tetapi artinya sering tidak lagi dipahami generasi muda.</p></div><span class="bm-start__state">Disiapkan pertama</span></li>
-        <li><span class="bm-start__n">02</span><div><h3>Lagu rohani</h3><p>Himne dan lagu ibadah, termasuk kisah di balik penulisannya.</p></div><span class="bm-start__state">Berikutnya</span></li>
-        <li><span class="bm-start__n">03</span><div><h3>Lagu yang sering dicari artinya</h3><p>Lagu Indonesia dan luar negeri yang paling banyak ditanyakan maknanya.</p></div><span class="bm-start__state">Berikutnya</span></li>
-      </ol>
     </section>
 
     <section class="section section--loose bm-usul" id="usul" aria-labelledby="usulTitle">
-      <div class="bm-usul__intro">
+      <div class="bm-usul__intro" data-reveal>
         <h2 id="usulTitle">Lagu apa yang ingin Anda pahami?</h2>
-        <p>Usulan Anda menentukan lagu yang kami tulis lebih dulu. Isian ini membuka WhatsApp dengan pesan yang sudah tersusun; website tidak menyimpan isiannya.</p>
+        <p>Usulan Anda menentukan lagu yang kami tulis berikutnya. Isian ini membuka WhatsApp dengan pesan yang sudah tersusun; website tidak menyimpan isiannya.</p>
       </div>
-      <form class="form bm-form" id="usulForm" novalidate>
+      <form class="form bm-form" id="usulForm" novalidate data-reveal>
         <label><span>Judul lagu</span>
           <input name="judul" id="usulJudul" type="text" autocomplete="off" required maxlength="120" aria-describedby="usulErr">
         </label>
@@ -162,7 +216,7 @@
       <p class="bm-foot__note">Bagian dari Bonaasina, Sipoholon, Tapanuli Utara.</p>
       <nav class="bm-foot__links" aria-label="Tautan bawah">
         <a href="/">Bonaasina Kos</a>
-        <a href="/tentang/">Tentang Bonaasina</a>
+        <a href="/musik/lagu/">Semua lagu</a>
         <a href="/kebijakan/">Kebijakan &amp; data pribadi</a>
         <a href="https://wa.me/6282245276374?text=Horas%2C%20saya%20mau%20melaporkan%20isi%20di%20Bona%20Music." target="_blank" rel="noopener">Laporkan isi atau hak cipta</a>
       </nav>
@@ -171,7 +225,10 @@
   </footer>
 
   <script src="/js/config.js?v=20261024a"></script>
+  <script src="/vendor/gsap.min.js" defer></script>
+  <script src="/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="/vendor/lenis.min.js" defer></script>
   <script src="/js/nav.js?v=20261024a" defer></script>
-  <script src="/musik/musik.js?v=20261209a" defer></script>
+  <script src="/musik/musik.js?v=20261209b" defer></script>
 </body>
 </html>

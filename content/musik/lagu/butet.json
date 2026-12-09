@@ -1,0 +1,74 @@
+{
+ "slug": "butet",
+ "judul": "Butet",
+ "judulArti": "\"Butet\" adalah panggilan sayang untuk anak perempuan dalam bahasa Batak.",
+ "koleksi": "batak",
+ "pencipta": "Diperdebatkan",
+ "penciptaCatatan": "Sebagian sumber menyebut Siddik Sitompul (S. Dis). Sumber lain menyebutnya lagu rakyat Batak Toba tanpa pencipta tercatat.",
+ "tahun": "Masa perang kemerdekaan (tahun pasti tidak tercatat)",
+ "bahasa": "Batak Toba",
+ "asal": "Tapanuli, Sumatera Utara",
+ "ringkas": "Lagu perjuangan berbentuk nyanyian penidur: seorang anak perempuan diminta bersabar karena ayahnya sedang bergerilya melawan penjajah, dan diyakinkan bahwa sang ayah akan pulang setelah musuh kalah.",
+ "makna": [
+  "Di permukaan, Butet terdengar seperti lagu untuk menidurkan anak. Isinya sebenarnya kabar dari medan perang: ayah sedang di pengungsian dan berjuang secara gerilya, sementara keluarga menunggu di rumah atau di tempat persembunyian.",
+  "Lagu ini mengikat dua hal yang dialami banyak keluarga Batak pada masa revolusi: perpisahan dengan orang tua, dan tugas membela tanah air. Di bagian akhir, harapan untuk si anak bukan hanya agar ayahnya pulang, tetapi agar ia tumbuh dan ikut berbakti kepada bangsa."
+ ],
+ "bagian": [
+  {
+   "label": "Bait awal",
+   "teks": "Ayah berada di pengungsian dan berperang secara gerilya dalam keadaan darurat. Si butet diminta bersabar."
+  },
+  {
+   "label": "Bait tengah",
+   "teks": "Si anak diminta tidak patah semangat selama menunggu kabar."
+  },
+  {
+   "label": "Bait berikutnya",
+   "teks": "Ayah akan segera pulang, dan musuh harus dikalahkan."
+  },
+  {
+   "label": "Bait akhir",
+   "teks": "Si anak didorong cepat besar dan menjadi anggota Palang Merah untuk membantu bangsa."
+  },
+  {
+   "label": "Refrein",
+   "teks": "Bunyi-bunyian vokal tanpa arti harfiah, khas nyanyian penidur."
+  }
+ ],
+ "kisah": [
+  "Menurut cerita yang dikutip dari Buletin Haba Kemdikbud (2018), lagu ini pertama kali dinyanyikan seorang bermarga Tobing untuk menidurkan putrinya di Gua Perjuangan, di hutan Naga Timbul. Warga Sitahuis dan Naga Timbul bersembunyi di gua itu, para lelaki menjaga Sitahuis, dan sebagian diam-diam mencetak ORITA (Oeang Republik Indonesia Tapanuli).",
+  "Cerita ini beredar dari mulut ke mulut dan belum bisa kami pastikan dari arsip sezaman. Kami menuliskannya sebagai cerita yang dipercaya masyarakat, bukan sebagai fakta sejarah yang sudah terbukti."
+ ],
+ "penciptaProfil": [
+  "Kepenciptaan Butet belum tuntas. Wikipedia Indonesia dan detikSumut menyebut Siddik Sitompul (S. Dis, 1904 sampai 1974), komponis Batak dari Pahae Julu. Menurut Wikipedia, ketika nama S. Dis Sitompul dijadikan nama jalan di Tarutung pada Juli 1971, penghargaannya disebut untuk lagu Butet dan 10 November 1945.",
+  "Sumber lain, termasuk artikel detikSumut yang mengutip Buletin Haba, memperlakukan Butet sebagai lagu rakyat tanpa nama pencipta. Bila Anda punya dokumen atau rekaman lama yang bisa memastikannya, kabari kami."
+ ],
+ "fakta": [
+  "\"Butet\" juga dipakai sehari-hari sebagai panggilan untuk anak perempuan Batak.",
+  "Lagu ini kembali dikenal luas lewat versi penyanyi cilik Thania (menurut detikSumut).",
+  "Butet sering dikelompokkan sebagai lagu perjuangan, bukan hanya lagu daerah."
+ ],
+ "sumber": [
+  {
+   "judul": "detikSumut: Lagu Butet, lirik, arti, dan makna perjuangan di baliknya",
+   "url": "https://www.detik.com/sumut/budaya/d-7914132/lagu-butet-lirik-arti-dan-makna-perjuangan-di-baliknya"
+  },
+  {
+   "judul": "detikSumut: 5 lagu Batak populer dan maknanya",
+   "url": "https://www.detik.com/sumut/budaya/d-7916588/5-lirik-lagu-batak-populer-dan-trending-di-tiktok-lengkap-dengan-maknanya"
+  },
+  {
+   "judul": "Wikipedia: Butet (lagu)",
+   "url": "https://id.wikipedia.org/wiki/Butet_(lagu)"
+  },
+  {
+   "judul": "Wikipedia: Siddik Sitompul",
+   "url": "https://id.wikipedia.org/wiki/Siddik_Sitompul"
+  },
+  {
+   "judul": "Merdeka.com: 4 lagu daerah Batak beserta maknanya",
+   "url": "https://www.merdeka.com/sumut/peringati-hari-musik-nasional-ini-x-lagu-daerah-batak-beserta-maknanya.html"
+  }
+ ],
+ "diperbarui": "2026-12-09"
+}

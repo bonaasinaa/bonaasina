@@ -12,7 +12,7 @@ Website untuk calon penyewa, admin untuk pemilik, dan dashboard untuk penghuni.
 | Admin | `/admin/` | Pemilik Bonaasina: menu Kos Sekitar (reservasi, persetujuan & refund, mitra kos, pemilik kos, fee & aturan, notifikasi), kamar, penghuni & akun login, kontrak, kondisi kamar, tagihan & kuitansi, pengumuman, piket, kerusakan, survei, daftar tunggu, laporan, log |
 | Dashboard penghuni | `/penghuni/` | Penghuni: tagihan & kuitansi PDF, kontrak digital, kondisi kamar, piket, pengumuman, lapor kerusakan, kartu penghuni |
 | Cek keaslian | `/cek/?k=…` | Siapa saja: memindai QR kartu penghuni/kuitansi |
-| Bona Music | `/musik/` | Siapa saja: pusat info lagu (makna, kisah, pencipta, fakta) dalam bahasa Indonesia. Tahap awal: halaman perkenalan + usulan lagu lewat WhatsApp. Pemilih *Bonaasina Kos / Bona Music* ada di atas semua halaman publik |
+| Bona Music | `/musik/` | Siapa saja: pusat info lagu (makna, kisah, pencipta, fakta) dalam bahasa Indonesia. Halaman lagu dibuat dari `content/musik/lagu/*.json` dengan `node scripts/musik-build.mjs`; usulan lagu lewat WhatsApp. Pemilih *Bonaasina Kos / Bona Music* ada di atas semua halaman publik |
 | Live chat | tombol chat di `/`, `/kos-sekitar/`, `/titip/`, `/sekitar/`, `/mitra/`; admin menu *Live chat* | Calon penyewa: tanya lewat website (bot menjawab dulu, lalu admin) sebagai alternatif WhatsApp |
 
 `/portal/` lama hanya mengalihkan ke `/penghuni/` (link portal lama sudah tidak berlaku).
